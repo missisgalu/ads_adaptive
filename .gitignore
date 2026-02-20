@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Временные файлы
+*.tmp
+*.log
+*.bak
+
+# Папки с видео (не коммитим большие файлы)
+input/*
+!input/.gitkeep
+output/*
+!output/.gitkeep
+
+# Исходные видео (если есть)
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.m4v
+*.flv
+
+# Но оставляем структуру папок
+!.gitkeep
